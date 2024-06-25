@@ -1,4 +1,0 @@
-Help us make these docs great!
-All GitHub docs are open source. See something that's wrong or unclear? Submit a pull request.
-
-[Learn how to contribute](https://docs.github.com/contributing)
